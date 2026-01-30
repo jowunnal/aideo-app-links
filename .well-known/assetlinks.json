@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "jinproject.aideo.app",
+    "sha256_cert_fingerprints": [
+      "5E:1A:0D:3E:82:DE:67:E7:E3:7F:AF:03:0E:01:AF:E2:B7:66:97:59:DD:39:A5:83:6F:56:73:5D:40:27:85:6E"
+    ]
+  }
+}]
